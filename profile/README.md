@@ -9,7 +9,7 @@
 
 Open-source tools for AI agents and the developers who build with them.
 
-[finrod.dev](https://finrodlabs.com)
+[finrodlabs.com](https://finrodlabs.com)
 
 </div>
 
